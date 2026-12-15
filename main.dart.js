@@ -28018,7 +28018,7 @@ var $async$uU=A.t(function(a,b){if(a===1)return A.o(b,r)
 for(;;)switch(s){case 0:if($.a5==null)A.ar4()
 $.a5.toString
 s=2
-return A.n(A.ap_("PUBLISHABLE_KEY_ANDA","URL_SUPABASE_ANDA"),$async$uU)
+return A.n(A.ap_("sb_publishable_bbMDNkuUQKTgAwJDG82Yiw_hSYegHfL","https://ijzasxfgnxvtxoalzcwg.supabase.co"),$async$uU)
 case 2:s=3
 return A.n(A.aaK(),$async$uU)
 case 3:q=A.wS()
